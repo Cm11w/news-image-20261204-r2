@@ -1,5 +1,5 @@
 // Friday 4 December 2026 — one day of world news in one picture.
-// Entry program for make.fun bounty news-image-20261204 (fourth revision).
+// Entry program for make.fun bounty news-image-20261204 (fifth revision).
 //
 // The front page itself is bundled as entry.png (1024x1024). This program
 // checks that picture against the gate's published limits — a whole PNG,
@@ -10,16 +10,19 @@
 // Local run (MAKEFUN_OUTPUT_DIR stands in for /output outside the grader):
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 //
-// Fourth revision: the page was redrawn after the third revision's live
-// result (rank 2131, judge 979084, top-ten bar 990500) was compared with
-// the live top ten once more. The winners' craft gaps were a recognisable
-// lon/lat world map instead of blob continents, five columns of taller
-// story cards with larger type and fuller two-to-three-line bodies, a
-// superscript story reference on every figure in the numbers strip, region
-// counts in the editor's note, and a four-level credibility legend. The
-// fourth revision rebuilds the page around those gaps while keeping the
-// same 39 verified stories dated Friday 4 December 2026: thirteen
-// illustrated cards (three leads, ten stories) and 26 dated briefs.
+// Fifth revision: one hour before the close the fourth revision stood at
+// rank 580 (judge 982711) against a top-ten bar of 990500, so the page was
+// compared with the live top ten once more. The remaining gaps were story
+// selection and brief legibility: the winners card the day's consequential
+// diplomacy (the Mercosur summit, Kim Jong Un's dawn return) where the
+// fourth revision carded minor health and volcano stories, and their brief
+// panels stay readable where the fourth revision's 26 briefs crowded the
+// panel. The fifth revision promotes the Mercosur summit and Kim's return
+// to cards, moves the Gaza oxygen and Shiveluch stories to the briefs,
+// widens the brief panel, adds a tanker to the Hormuz lead scene, and
+// explains Kim's Friday-dawn crossing in the date check. It carries 38
+// verified stories dated Friday 4 December 2026: thirteen illustrated
+// cards (three leads, ten stories) and 25 dated briefs.
 
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
