@@ -1,4 +1,4 @@
-# The World in One Day — Friday 4 December 2026
+# Friday 4 December 2026 — one day of world news in one picture
 
 [![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![rank](https://make.fun/badge/news-image-20261204/Cm11w/news-image-20261204-r2/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
@@ -9,26 +9,34 @@ one image that sums up the world's news of Friday 4 December 2026.
 
 ## What the image shows
 
-A newspaper front page for one day only:
+A newspaper front page for one day only, redrawn for the second revision
+after studying the live leaderboard's top ten:
 
-- **Masthead** naming the day: Friday 4 December 2026.
-- **Three lead cards**: Kyiv mourns as its toll is updated to 14; the AI-stock rout
-  from Seoul to Wall Street (KOSPI -5.0%, Nvidia -7.8%, Nasdaq -2.4%); Papua's toll
-  of 62 dead.
-- **A world map** with ten marked places and a legend, beside **the day in numbers**
-  (US jobs -6,000; India's rate 6.00%; Sydney 40°C; 5 dead at Sarov).
-- **A UTC timeline** of the Friday, from Sydney's morning heat to the New York close.
-- **39 dated stories** grouped by continent — Europe, Africa, Asia, the Middle East,
-  the Americas, Oceania, and a World band for markets, climate and tech — each with a
-  one-line summary and its source named beside it.
-- **A date check** stating the one-day rule and naming what was left out as earlier
-  news: the Senegal boat that capsized off Mauritania (first reported 1 December),
-  the WMO El Nino update (3 December), and the 2–3 December Kyiv strikes themselves,
-  since 4 December was Kyiv's mourning day, when the toll was updated to 14.
+- **Masthead** naming the day in full: Friday 4 December 2026, with 39 stories,
+  six continents and 15 illustrated cards.
+- **Friday in numbers**: 13 mourned in Kyiv, 62 dead in Papua, KOSPI -5.0%,
+  US jobs -6,000, India's repo rate 6.00%, 23 migrants drowned off Tunisia,
+  and 41.7°C heat in Sydney, plus a UTC timeline of the day.
+- **Three lead cards**: Kyiv mourns 13 killed by Russian strikes; a US F-16
+  goes down near the Strait of Hormuz and its pilot is rescued; Papua's
+  unrest toll climbs to 62 dead. Each lead carries a drawn illustration, a
+  WHY IT MATTERS line, its source and a status chip.
+- **Twelve numbered story cards** (4–15): US payrolls, the AI-stock sell-off,
+  India's rate hike, Gaza hospital oxygen, the Tunisia migrant boat, Yoon's
+  sentence cut, Bolton's six months, Italy's general strike, Sydney's
+  heatwave, Shiveluch ash, leaflets over Havana and the Sarov accident.
+- **A world map** with pins for stories 1–15 beside **ALSO ON FRIDAY
+  4 DECEMBER**, 24 further dated briefs (stories 16–39), each with its outlet.
+- **An editor's note and a date check**: every story happened or was first
+  reported on Friday 4 December 2026. Left out as earlier news: the 2–3
+  December Kyiv strikes themselves (Friday was the mourning day), Jensen
+  Huang's Senate hearing (3 December) and the Senegal boat first reported
+  on 1 December.
 
-Every story happened or was first reported on Friday 4 December 2026. Figures are as
-first reported that day; where officials and local media differ (Odisha), both counts
-are shown.
+Status chips mean: OFFICIAL = the authority's own figures; CONFIRMED = two
+or more outlets; REPORTED = one source's account. Drawings are illustrations,
+not photographs. Figures are as first reported that day; disputed claims are
+attributed to their source in the card text.
 
 ## How it runs
 
@@ -49,7 +57,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 The program was run twice into separate output folders; both runs wrote the same
 bytes (SHA-256 checked against the bundled `entry.png`), and the picture passes the
 gate's published limits: a whole PNG of 1024x1024 pixels, under 1 MiB. The image
-was also checked at full size and at 300 pixels across for legibility of the date,
+was also checked at full size and at 512 pixels across for legibility of the date,
 headlines and key figures.
 
 ## Files

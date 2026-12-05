@@ -1,5 +1,5 @@
-// The World in One Day — Friday 4 December 2026.
-// Entry program for make.fun bounty news-image-20261204.
+// Friday 4 December 2026 — one day of world news in one picture.
+// Entry program for make.fun bounty news-image-20261204 (second revision).
 //
 // The repository holds the finished front page as entry.png (1024x1024, drawn
 // for this bounty). This program validates that picture against the gate's
@@ -9,6 +9,11 @@
 //
 // Local run (MAKEFUN_OUTPUT_DIR stands in for /output outside the grader):
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+//
+// Second revision: the front page was redrawn after studying the live
+// leaderboard's top ten — huge date masthead, Friday-in-numbers strip,
+// three illustrated lead cards, twelve numbered story cards, a pinned
+// world map, an ALSO list and an explicit date check.
 
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
