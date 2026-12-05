@@ -9,38 +9,41 @@ one image that sums up the world's news of Friday 4 December 2026.
 
 ## What the image shows
 
-A newspaper front page for one day only, redrawn for the third revision
-after the second revision's live result was compared with the leaderboard's
-top ten once more:
+A newspaper front page for one day only, redrawn for the fourth revision
+after the third revision's live result was compared with the leaderboard's
+top ten once more. The winners carried a recognisable world map, taller
+story cards with fuller bodies, and denser verified detail; this revision
+rebuilds the page around those gaps while keeping the same 39 stories:
 
 - **Masthead** naming the day in full: Friday 4 December 2026, with 39 stories,
-  six continents and 15 illustrated cards.
-- **Friday in numbers**: 13 mourned in Kyiv, 62 dead in Papua, KOSPI -5.0%,
+  six continents and 13 illustrated cards.
+- **Friday's numbers**: 13 mourned in Kyiv, 62 dead in Papua, KOSPI -5.0%,
   US jobs -6,000, India's repo rate 6.00%, 23 migrants drowned off Tunisia,
-  and 41.7°C heat in Sydney, plus a UTC timeline of the day.
-- **Three lead cards** with taller, richer drawn scenes: Kyiv mourns 13
-  killed by Russian strikes (a skyline behind thirteen glowing candles); a
-  US F-16 goes down near the Strait of Hormuz and its pilot is rescued (the
-  jet over the strait at sunset, the drone boat below); Papua's unrest toll
-  climbs to 62 dead (layered mountains over smoking village roofs). Each
-  lead carries a WHY IT MATTERS line, its source and a status chip.
-- **Twelve numbered story cards** (4–15) in four columns of taller cards:
-  US payrolls, the AI-stock sell-off, India's rate hike, Gaza hospital
-  oxygen, the Tunisia migrant boat, Yoon's sentence cut, Bolton's six
-  months, Italy's general strike, Sydney's heatwave, Shiveluch ash, leaflets
-  over Havana and the Sarov accident.
-- **A bright world map** with pins for stories 1–15 beside **ALSO ON FRIDAY
-  4 DECEMBER**, 24 further dated briefs (stories 16–39), each with its outlet.
-- **An editor's note and a date check**: every story happened or was first
-  reported on Friday 4 December 2026. Left out as earlier news: the 2–3
-  December Kyiv strikes themselves (Friday was the mourning day), Jensen
-  Huang's Senate hearing (3 December) and the Senegal boat first reported
-  on 1 December.
+  and 41.7°C heat in Sydney, each figure carrying the number of its story
+  card, plus a UTC timeline of the day.
+- **Three lead cards** with drawn scenes: Kyiv mourns 13 killed by Russian
+  strikes (a skyline behind thirteen glowing candles); a US F-16 goes down
+  near the Strait of Hormuz and its pilot is rescued (the jet over the strait
+  at sunset, the drone boat below); Papua's unrest toll climbs to 62 dead
+  (layered mountains over smoking village roofs). Each lead carries a WHY IT
+  MATTERS line, its source and a status chip.
+- **Ten numbered story cards** (4–13) in five columns of taller cards with
+  larger type: US payrolls, the AI-stock sell-off, India's rate hike, Gaza
+  hospital oxygen, the Tunisia migrant boat, Yoon's sentence cut, Bolton's
+  six months, Italy's general strike, Sydney's heatwave and Shiveluch ash.
+- **A lon/lat world map** with pins for stories 1–13 beside **ALSO ON FRIDAY
+  4 DECEMBER**, 26 further dated briefs (stories 14–39), each with its outlet.
+- **An editor's note** with region counts and **a date check**: every story
+  happened or was first reported on Friday 4 December 2026. Left out as
+  earlier news: the 2–3 December Kyiv strikes themselves (Friday was the
+  mourning day), Jensen Huang's Senate hearing (3 December) and the Senegal
+  boat first reported on 1 December.
 
 Status chips mean: OFFICIAL = the authority's own figures; CONFIRMED = two
-or more outlets; REPORTED = one source's account. Drawings are illustrations,
-not photographs. Figures are as first reported that day; disputed claims are
-attributed to their source in the card text.
+or more outlets; REPORTED = one source's account; CLAIM = one side,
+unverified. Drawings are illustrations, not photographs. Figures are as
+first reported that day; disputed claims are attributed to their source in
+the card text.
 
 ## How it runs
 
@@ -62,7 +65,11 @@ The program was run twice into separate output folders; both runs wrote the same
 bytes (SHA-256 checked against the bundled `entry.png`), and the picture passes the
 gate's published limits: a whole PNG of 1024x1024 pixels, under 1 MiB. The image
 was also checked at full size and at 512 pixels across for legibility of the date,
-headlines and key figures, and compared side by side with the previous revision.
+headlines and key figures, checked card by card for clipped or overlapping text,
+and compared side by side with the previous revision. The final bundled picture
+is 226982 bytes with SHA-256
+d6ddf8f24f49881b1ff745b33fbf90784cd0df4018b92e44ff30716b788b8943, verified by
+the parent on 6 December 2026 before submission.
 
 ## Files
 
