@@ -9,23 +9,27 @@ one image that sums up the world's news of Friday 4 December 2026.
 
 ## What the image shows
 
-A newspaper front page for one day only, redrawn for the second revision
-after studying the live leaderboard's top ten:
+A newspaper front page for one day only, redrawn for the third revision
+after the second revision's live result was compared with the leaderboard's
+top ten once more:
 
 - **Masthead** naming the day in full: Friday 4 December 2026, with 39 stories,
   six continents and 15 illustrated cards.
 - **Friday in numbers**: 13 mourned in Kyiv, 62 dead in Papua, KOSPI -5.0%,
   US jobs -6,000, India's repo rate 6.00%, 23 migrants drowned off Tunisia,
   and 41.7°C heat in Sydney, plus a UTC timeline of the day.
-- **Three lead cards**: Kyiv mourns 13 killed by Russian strikes; a US F-16
-  goes down near the Strait of Hormuz and its pilot is rescued; Papua's
-  unrest toll climbs to 62 dead. Each lead carries a drawn illustration, a
-  WHY IT MATTERS line, its source and a status chip.
-- **Twelve numbered story cards** (4–15): US payrolls, the AI-stock sell-off,
-  India's rate hike, Gaza hospital oxygen, the Tunisia migrant boat, Yoon's
-  sentence cut, Bolton's six months, Italy's general strike, Sydney's
-  heatwave, Shiveluch ash, leaflets over Havana and the Sarov accident.
-- **A world map** with pins for stories 1–15 beside **ALSO ON FRIDAY
+- **Three lead cards** with taller, richer drawn scenes: Kyiv mourns 13
+  killed by Russian strikes (a skyline behind thirteen glowing candles); a
+  US F-16 goes down near the Strait of Hormuz and its pilot is rescued (the
+  jet over the strait at sunset, the drone boat below); Papua's unrest toll
+  climbs to 62 dead (layered mountains over smoking village roofs). Each
+  lead carries a WHY IT MATTERS line, its source and a status chip.
+- **Twelve numbered story cards** (4–15) in four columns of taller cards:
+  US payrolls, the AI-stock sell-off, India's rate hike, Gaza hospital
+  oxygen, the Tunisia migrant boat, Yoon's sentence cut, Bolton's six
+  months, Italy's general strike, Sydney's heatwave, Shiveluch ash, leaflets
+  over Havana and the Sarov accident.
+- **A bright world map** with pins for stories 1–15 beside **ALSO ON FRIDAY
   4 DECEMBER**, 24 further dated briefs (stories 16–39), each with its outlet.
 - **An editor's note and a date check**: every story happened or was first
   reported on Friday 4 December 2026. Left out as earlier news: the 2–3
@@ -58,7 +62,7 @@ The program was run twice into separate output folders; both runs wrote the same
 bytes (SHA-256 checked against the bundled `entry.png`), and the picture passes the
 gate's published limits: a whole PNG of 1024x1024 pixels, under 1 MiB. The image
 was also checked at full size and at 512 pixels across for legibility of the date,
-headlines and key figures.
+headlines and key figures, and compared side by side with the previous revision.
 
 ## Files
 
