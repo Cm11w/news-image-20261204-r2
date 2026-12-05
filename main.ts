@@ -1,5 +1,5 @@
 // Friday 4 December 2026 — one day of world news in one picture.
-// Entry program for make.fun bounty news-image-20261204 (fifth revision).
+// Entry program for make.fun bounty news-image-20261204 (sixth revision).
 //
 // The front page itself is bundled as entry.png (1024x1024). This program
 // checks that picture against the gate's published limits — a whole PNG,
@@ -23,6 +23,13 @@
 // explains Kim's Friday-dawn crossing in the date check. It carries 38
 // verified stories dated Friday 4 December 2026: thirteen illustrated
 // cards (three leads, ten stories) and 25 dated briefs.
+//
+// Sixth revision: the fifth revision scored 983007 (rank 508) against a
+// rank-50 prize bar of 988555, so the cards were filled out to the
+// winners' three-line bodies with verified detail (the revised October
+// payrolls figure, Nvidia and AMD down about 8%, India's 7.5% outlook,
+// Bolton's lost pension, Parramatta at 40.3°C, the Kyiv toll conflict and
+// Papua's 1,900 extra personnel), on taller cards with no clipped text.
 
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';

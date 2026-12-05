@@ -9,14 +9,16 @@ one image that sums up the world's news of Friday 4 December 2026.
 
 ## What the image shows
 
-A newspaper front page for one day only, redrawn for the fifth revision
-one hour before the close, after the fourth revision's live result (rank
-580, judge 982711, top-ten bar 990500) was compared with the leaderboard's
-top ten once more. The winners card the day's consequential diplomacy and
-keep their brief panels readable; this revision promotes the Mercosur
-summit and Kim Jong Un's dawn return to cards, moves the Gaza oxygen and
-Shiveluch volcano stories to the briefs, widens the brief panel, and adds
-a tanker to the Hormuz lead scene. It carries 38 stories:
+A newspaper front page for one day only, redrawn for the fifth and sixth
+revisions one hour before the close, after the fourth revision's live
+result (rank 580, judge 982711, top-ten bar 990500) was compared with the
+leaderboard's top ten once more. The winners card the day's consequential
+diplomacy, keep their brief panels readable, and fill their cards with
+three-line bodies; these revisions promote the Mercosur summit and Kim
+Jong Un's dawn return to cards, move the Gaza oxygen and Shiveluch
+volcano stories to the briefs, widen the brief panel, add a tanker to
+the Hormuz lead scene, and fill every card body with verified detail on
+taller cards. The page carries 38 stories:
 
 - **Masthead** naming the day in full: Friday 4 December 2026, with 38 stories,
   six continents and 13 illustrated cards.
@@ -72,8 +74,8 @@ was checked at full size and at 512 pixels across for legibility of the date,
 headlines and key figures, checked card by card for clipped or overlapping
 text (the generator's overlap detector reports no warnings), and compared
 side by side with the previous revision and the live top ten. The final
-bundled picture is 224933 bytes with SHA-256
-ef123a7483328014b507525978b27b8c0cb682d71e197149b7eb8a9de19a9735, verified
+bundled picture is 235900 bytes with SHA-256
+0c0b0c06331aa176e2550a70cf79933df0cc25f75e1127ff97c309399235436d, verified
 on 6 December 2026 before submission.
 
 ## Files
